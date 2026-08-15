@@ -1,0 +1,676 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1>My Personal Portfolio</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#signup">Sign Up</a>
+        <a href="#about">About Me</a>
+        <a href="#gallery">My Gallery</a>
+        <a href="#contact">Contact Me</a>
+    </nav>
+
+</header>
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <h2>Hello, I'm Kiran Rajesh</h2>
+
+        <p>
+            Welcome to my personal portfolio website.
+        </p>
+
+        <p>
+            I am a B.Tech student interested in
+            web development, programming and technology.
+        </p>
+
+        <a href="#about" class="button">
+            Know More About Me
+        </a>
+
+    </div>
+
+</section>
+
+<section id="signup" class="section">
+
+    <div class="container">
+
+        <h2>Sign Up</h2>
+
+        <p class="description">
+            Create your account by filling in the registration form below.
+        </p>
+
+
+        <form>
+
+            <div class="form-group">
+
+                <label for="firstname">
+                    First Name
+                </label>
+
+                <input
+                    type="text"
+                    id="firstname"
+                    name="firstname"
+                    placeholder="Enter your first name"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="lastname">
+                    Last Name
+                </label>
+
+                <input
+                    type="text"
+                    id="lastname"
+                    name="lastname"
+                    placeholder="Enter your last name"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="username">
+                    Username
+                </label>
+
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="Enter username"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="password">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter password"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="confirmPassword">
+                    Confirm Password
+                </label>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    name="confirmPassword"
+                    placeholder="Confirm password"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="dob">
+                    Date of Birth
+                </label>
+
+                <input
+                    type="date"
+                    id="dob"
+                    name="dob"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="gender">
+                    Gender
+                </label>
+
+                <select id="gender" name="gender">
+
+                    <option value="">
+                        Select Gender
+                    </option>
+
+                    <option value="male">
+                        Male
+                    </option>
+
+                    <option value="female">
+                        Female
+                    </option>
+
+                    <option value="other">
+                        Other
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="phone">
+                    Phone Number
+                </label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Enter phone number"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="address">
+                    Address
+                </label>
+
+                <textarea
+                    id="address"
+                    name="address"
+                    placeholder="Enter your address"
+                ></textarea>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="city">
+                    City
+                </label>
+
+                <input
+                    type="text"
+                    id="city"
+                    name="city"
+                    placeholder="Enter city"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="state">
+                    State
+                </label>
+
+                <input
+                    type="text"
+                    id="state"
+                    name="state"
+                    placeholder="Enter state"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="country">
+                    Country
+                </label>
+
+                <input
+                    type="text"
+                    id="country"
+                    name="country"
+                    placeholder="Enter country"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="pincode">
+                    Pin Code
+                </label>
+
+                <input
+                    type="text"
+                    id="pincode"
+                    name="pincode"
+                    placeholder="Enter pin code"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="qualification">
+                    Qualification
+                </label>
+
+                <input
+                    type="text"
+                    id="qualification"
+                    name="qualification"
+                    placeholder="Enter qualification"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="skills">
+                    Skills
+                </label>
+
+                <input
+                    type="text"
+                    id="skills"
+                    name="skills"
+                    placeholder="Enter your skills"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="photo">
+                    Profile Photo
+                </label>
+
+                <input
+                    type="file"
+                    id="photo"
+                    name="photo"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="website">
+                    Website
+                </label>
+
+                <input
+                    type="url"
+                    id="website"
+                    name="website"
+                    placeholder="Enter website URL"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="color">
+                    Favorite Color
+                </label>
+
+                <input
+                    type="color"
+                    id="color"
+                    name="color"
+                >
+
+            </div>
+
+
+            <div class="checkbox-group">
+
+                <input
+                    type="checkbox"
+                    id="terms"
+                    name="terms"
+                >
+
+                <label for="terms">
+                    I agree to the terms and conditions.
+                </label>
+
+            </div>
+
+
+            <div class="form-buttons">
+
+                <button type="submit">
+                    Register
+                </button>
+
+                <button type="reset">
+                    Reset
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ME ================= -->
+
+<section id="about" class="section">
+
+    <div class="container">
+
+        <h2>About Me</h2>
+
+        <p>
+            Hello! I am Kiran Rajesh. I am a B.Tech student
+            interested in software development, web technologies
+            and programming.
+        </p>
+
+
+        <h3>My Skills</h3>
+
+        <ul>
+
+            <li>HTML5</li>
+
+            <li>CSS3</li>
+
+            <li>JavaScript</li>
+
+            <li>Python</li>
+
+            <li>Django</li>
+
+            <li>Database Management</li>
+
+        </ul>
+
+
+        <h3>My Achievements</h3>
+
+        <ul>
+
+            <li>
+                Completed academic projects
+            </li>
+
+            <li>
+                Participated in technical activities
+            </li>
+
+            <li>
+                Developed web-based applications
+            </li>
+
+        </ul>
+
+
+        <h3>My Goal</h3>
+
+        <p>
+            My goal is to become a skilled software developer
+            and build useful technology solutions.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="gallery" class="section">
+
+    <div class="container">
+
+        <h2>My Gallery</h2>
+
+        <p class="description">
+            Some photos from my gallery.
+        </p>
+
+
+        <div class="gallery">
+
+            <div class="photo">
+                <img
+                    src="https://via.placeholder.com/300x200?text=Photo+1"
+                    alt="Photo 1"
+                >
+            </div>
+
+            <div class="photo">
+                <img
+                    src="https://via.placeholder.com/300x200?text=Photo+2"
+                    alt="Photo 2"
+                >
+            </div>
+
+            <div class="photo">
+                <img
+                    src="https://via.placeholder.com/300x200?text=Photo+3"
+                    alt="Photo 3"
+                >
+            </div>
+
+            <div class="photo">
+                <img
+                    src="https://via.placeholder.com/300x200?text=Photo+4"
+                    alt="Photo 4"
+                >
+            </div>
+
+            <div class="photo">
+                <img
+                    src="https://via.placeholder.com/300x200?text=Photo+5"
+                    alt="Photo 5"
+                >
+            </div>
+
+            <div class="photo">
+                <img
+                    src="https://via.placeholder.com/300x200?text=Photo+6"
+                    alt="Photo 6"
+                >
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="contact" class="section">
+
+    <div class="container">
+
+        <h2>Contact Me</h2>
+
+        <p class="description">
+            Feel free to contact me using the details given below.
+        </p>
+
+
+        <div class="contact-details">
+
+            <p>
+                <strong>Email:</strong>
+                kiran@example.com
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                +91 XXXXX XXXXX
+            </p>
+
+            <p>
+                <strong>Location:</strong>
+                Kerala, India
+            </p>
+
+        </div>
+
+
+        <h3>Contact Form</h3>
+
+
+        <form>
+
+            <div class="form-group">
+
+                <label for="contactName">
+                    Name
+                </label>
+
+                <input
+                    type="text"
+                    id="contactName"
+                    name="contactName"
+                    placeholder="Enter your name"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="contactEmail">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="contactEmail"
+                    name="contactEmail"
+                    placeholder="Enter your email"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="subject">
+                    Subject
+                </label>
+
+                <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="Enter subject"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="message">
+                    Message
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Enter your message"
+                ></textarea>
+
+            </div>
+
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+
+        <h3>My Location</h3>
+
+        <iframe
+            src="https://www.google.com/maps?q=Kerala,India&output=embed"
+            width="100%"
+            height="300"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+
+    </div>
+
+</section>
+
+
+
+
+<footer>
+
+    <p>
+        &copy; 2026 Kiran Rajesh.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+</body>
+</html>
+```
